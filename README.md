@@ -7,8 +7,8 @@
 
 ---
 
-## 🚀 What I'm Working On
-- 🎬 Netflix Dataset — EDA & Content Intelligence Analysis (MCA Final Project)
+## 🚀 Projects and Working
+- 🎬 Netflix Insight Engine - AI Recommendation System with EDA (Completed)
 - 📈 Crime Data Analysis of Indian Cities (Completed)
 
 ## 🌱 Currently Learning
